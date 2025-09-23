@@ -1,0 +1,11 @@
+# GameMaker Studio 2 ignore
+*.yyk
+*.yymps
+*.yypx
+cache/
+Targets/
+*.exe
+*.apk
+*.dll
+*.pdb
+*.swp

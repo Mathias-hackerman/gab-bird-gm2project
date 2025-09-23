@@ -1,0 +1,3 @@
+if equipar {
+	arma = true;
+}

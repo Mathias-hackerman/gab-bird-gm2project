@@ -1,0 +1,1 @@
+instance_create_layer(x + 8, y, "Shoot", obj_bala_gabbird);

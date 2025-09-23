@@ -1,0 +1,1 @@
+criar_luz(x, y, c_yellow, 1, 1, id)

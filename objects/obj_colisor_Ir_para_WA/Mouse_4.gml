@@ -1,0 +1,1 @@
+room_goto(WA1p1);

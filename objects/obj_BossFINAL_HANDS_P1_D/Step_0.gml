@@ -1,0 +1,1 @@
+script_execute(estadoMao_WC);

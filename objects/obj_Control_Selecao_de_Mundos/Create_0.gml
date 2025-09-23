@@ -1,0 +1,1 @@
+global.ir_para_WA = false;

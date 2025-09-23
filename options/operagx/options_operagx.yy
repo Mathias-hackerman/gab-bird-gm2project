@@ -1,0 +1,18 @@
+{
+  "resourceType": "GMOperaGXOptions",
+  "resourceVersion": "1.0",
+  "name": "operagx",
+  "option_operagx_display_cursor": true,
+  "option_operagx_editUrl": "https://create.gx.games/game/e2f7888f-aa24-410a-9571-7372de264631/edit",
+  "option_operagx_game_name": "GabBird 2 BETA 3.0",
+  "option_operagx_guid": "e2f7888f-aa24-410a-9571-7372de264631",
+  "option_operagx_internalShareUrl": "https://gx.games/games/fzzqap/gabbird-2-beta-3-0/tracks/c56f5208-eb67-4d6d-a193-032264d8f730/",
+  "option_operagx_interpolate_pixels": true,
+  "option_operagx_next_version": "1.0.0.3",
+  "option_operagx_publicShareUrl": "",
+  "option_operagx_scale": 0,
+  "option_operagx_team_id": "ebc6d107-ffe8-4c36-a6e7-503e2bf1f8a8",
+  "option_operagx_team_name": "MestreKleper studio",
+  "option_operagx_texture_page": "2048x2048",
+  "option_operagx_version": "1.0.0.2",
+}
